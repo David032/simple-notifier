@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Notification Relay</string>
+    <string name="instructions">\n1. Grant notification access.\n2. Grant Bluetooth permission and turn on Bluetooth.\n3. Start the relay, then connect and pair from your BLE receiver.\n\nNotification titles and text are sent to the connected, paired receiver. Only pair devices you trust. Stop the relay to stop sharing.</string>
+    <string name="grant_access">Grant notification access</string>
+    <string name="allow_status">Allow relay status notification</string>
+    <string name="start_relay">Start relay</string>
+    <string name="stop_relay">Stop relay</string>
+    <string name="status_format">Notification access: %1$s\nListener: %2$s\nRelay: %3$s</string>
+    <string name="granted">granted</string>
+    <string name="not_granted">not granted</string>
+    <string name="connected">connected</string>
+    <string name="not_connected">not connected</string>
+</resources>
